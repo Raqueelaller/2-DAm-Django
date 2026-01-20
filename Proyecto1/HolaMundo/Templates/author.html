@@ -8,12 +8,12 @@
 <ul>
 {% for aut in authors %}
 <li>{{ aut }}</li>
+<button><a href="/author_update/{{ aut.id }}">editar autor</a></button>
+<button><a href="/author_delete/{{ aut.id }}">eliminar autor</a></button>
+
 {% endfor %}
 </ul>
+<button><a href="/author_create/">crear nuevo autor</a></button>
+
 </html>
 {%endblock content%}
-{%block footer%}
-<footer>
-    <p>&copy; Esta parte es autores</p>
-</footer>
-{%endblock footer%}

@@ -1,0 +1,10 @@
+{% extends 'index.html' %}
+{%block title%} editar libro {%endblock title%}
+{%block content%}
+{%csrf_token%}
+<form action="" method="POST">
+{%csrf_token%}
+{{book_form}}
+<button type="submit">Guardar</button>
+</form>
+{%endblock content%}

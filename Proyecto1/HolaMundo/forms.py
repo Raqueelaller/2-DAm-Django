@@ -1,5 +1,5 @@
 from django import forms
-from .models import Author # importamos el modelo que nos hace falta, en este caso
+from .models import Author, Book # importamos el modelo que nos hace falta, en este caso
 # necestimos insertar autores
 #Creamos nuestro primer Form
 class AutorForm (forms.ModelForm): #Vamos a crear un formulario de Django , basado en un
@@ -16,4 +16,9 @@ class AutorForm (forms.ModelForm): #Vamos a crear un formulario de Django , basa
 # # fields= ('name','last_name') #En esta caso especificamos los campos que queramos que
 # aparezcan en el form.
 #En nuestro caso como solo tenemos tres campos vamos a ponerlos todos:
+        fields='__all__'
+    
+class BookForm (forms.ModelForm):
+    class Meta:
+        model=Book
         fields='__all__'

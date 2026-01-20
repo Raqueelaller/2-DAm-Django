@@ -28,4 +28,9 @@ urlpatterns = [
     path('authors/', views.authors),
     path('books/', views.books),
     path('author_create/', views.author_create), # type: ignore
+    path('author_update/<int:pk>/', views.author_update), # type: ignore
+    path ('author_delete/<int:pk>/', views.author_delete), # type: ignore
+    path ('book_create/',views.book_create), # type: ignore
+    path ('book_update/<int:pk>/',views.book_update), # type: ignore
+    path ('book_delete/<int:pk>/',views.book_delete), # type: ignore
 ]

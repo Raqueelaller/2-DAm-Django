@@ -17,12 +17,17 @@
 <td>{{ bo.cod }}</td>
 <td>{% for a in bo.author.all %}
     {{ a }},
+
+    
 {% endfor %}
-
-
+<button><a href="/book_update/{{ bo.id }}">editar libro</a></button>
+<button><a href="/book_delete/{{ bo.id }}">eliminar libro</a></button>
 </td>
 </tr>
 {% endfor %}
 </tbody>
 </table>
+
+<button><a href="/book_create/">Registrar nuevo libro</a></button>
+
 {%endblock content%}
