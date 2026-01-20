@@ -20,14 +20,14 @@
 
     
 {% endfor %}
-<button><a href="/book_update/{{ bo.id }}">editar libro</a></button>
-<button><a href="/book_delete/{{ bo.id }}">eliminar libro</a></button>
+<a class="btn btn-secondary"  href="/book_update/{{ bo.id }}">editar libro</a>
+<a class="btn btn-danger" href="/book_delete/{{ bo.id }}">eliminar libro</a>
 </td>
 </tr>
 {% endfor %}
 </tbody>
 </table>
 
-<button><a href="/book_create/">Registrar nuevo libro</a></button>
+<a class="btn btn-primary" href="/book_create/">Registrar nuevo libro</a>
 
 {%endblock content%}
