@@ -1,0 +1,19 @@
+{%extends "index.html"%}
+
+<h1>{%block title%}Listado de autores{%endblock title%}</h1>
+
+{%block content%}
+<html>
+<h1>Listado de autores</h1>
+<ul>
+{% for aut in authors %}
+<li>{{ aut }}</li>
+{% endfor %}
+</ul>
+</html>
+{%endblock content%}
+{%block footer%}
+<footer>
+    <p>&copy; Esta parte es autores</p>
+</footer>
+{%endblock footer%}

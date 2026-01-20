@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{%block title%} Blog de autores y libros {%endblock title%}</title>
+{% block css %}
+{% endblock css %}
+</head>
+<body>
+
+{%block menu%}
+<ul>
+<li><a href="/authors/">Autores</a></li>
+<li><a href="/books/">Libros</a></li>
+<li><a href="/author_create/">Insertar autor</a></li>
+</ul>
+{%endblock menu%}
+
+{%block content%}
+{%endblock content %}
+{%block footer%}
+<footer>
+    <p>&copy; app creada por Raquel</p>
+</footer>
+{%endblock footer%}
+</body>
+</html>

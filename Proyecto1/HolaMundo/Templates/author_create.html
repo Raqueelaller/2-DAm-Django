@@ -1,0 +1,10 @@
+
+{% extends 'index.html' %}
+{%block title%} Registrar nuevo autor {%endblock title%}
+{%block content%}
+<form action="" method="post">
+    {%csrf_token%}
+    {{author_form}}
+    <button type="submit">Guardar</button>
+</form>
+{%endblock content%}
